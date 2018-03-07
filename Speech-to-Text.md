@@ -1,0 +1,2 @@
+Watson Speech to Text (STT) is used to transcribe our call recordings. Our web-app uses the [Java SDK for Watson](https://github.com/watson-developer-cloud/java-sdk) when calling the STT service. We call the WebSockets endpoint passing our call recording to the API as an InputStream. [Speaker labels](https://console.bluemix.net/docs/services/speech-to-text/output.html#output) are applied to the response of the STT service to allow our web-app determine the utterance per speaker on the call.  
+
