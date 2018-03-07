@@ -1,4 +1,4 @@
-Our Call Analytics web-app is designed to access call recordings hosted on IBM Cloud Object Storage, transcribe these calls then gather call insights using Watson. To achieve these goals we use the following services on IBM Cloud: 
+Our Call Analytics web-app is designed to access call recordings hosted on IBM Cloud Object Storage, transcribe these calls, then gather call insights using Watson. To achieve these goals we use the following services on IBM Cloud: 
 - IBM Cloud Object Storage
 - Watson Speech to Text 
 - Watson Tone Analyzer
