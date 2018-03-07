@@ -1,0 +1,1 @@
+Db2 Warehouse on Cloud is used to store the raw insights pulled from call recordings. Our db schema consists of just 4 tables, as follows: 
